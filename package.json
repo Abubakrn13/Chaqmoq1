@@ -4,10 +4,17 @@
   "private": true,
   "description": "Chaqmoq — offline-first multi-tenant POS SaaS",
   "scripts": {
-    "build": "echo 'Using pre-built dist'",
+    "build": "npm ci",
     "start": "node server.js"
   },
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
   }
 }
+
