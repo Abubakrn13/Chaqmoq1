@@ -1,0 +1,82 @@
+{
+  "shops": [
+    {
+      "id": "f6bc306e-9ba6-43c2-8f1a-88cafa2ae6f0",
+      "name": "E-store",
+      "subscription": {
+        "status": "active",
+        "startedAt": 1783022714125,
+        "activeUntil": 1785614714125
+      },
+      "createdAt": 1783022714125
+    }
+  ],
+  "users": [
+    {
+      "id": "b38c1564-aa55-4e84-b810-2bc9ab0c5d0a",
+      "shopId": null,
+      "name": "Platforma admin",
+      "phone": "superadmin",
+      "passwordHash": "$2a$10$Bf4XDdqTQlhzGKgylL/FWurdFC0BIcKIdf9i1NeqVCu6sYsrJqV2O",
+      "role": "superadmin",
+      "createdAt": 1783022659597
+    },
+    {
+      "id": "6ea2be66-34bf-46aa-9d83-eba6c70839e2",
+      "shopId": "f6bc306e-9ba6-43c2-8f1a-88cafa2ae6f0",
+      "name": "Abubakr",
+      "phone": "+998949234900",
+      "passwordHash": "$2a$10$w7kufVslLJPVC539jYjKy.adD5FiLXVtniP4IK8.t8/NYOKZqsIKW",
+      "role": "owner",
+      "createdAt": 1783022714245
+    }
+  ],
+  "products": [
+    {
+      "name": "soska",
+      "barcode": "4958395895",
+      "category": "Boshqa",
+      "price": 12000,
+      "cost": 16000,
+      "stock": 0,
+      "low": 5,
+      "id": "6e513b0c-ea39-4d2b-b110-432184d09cab",
+      "shopId": "f6bc306e-9ba6-43c2-8f1a-88cafa2ae6f0",
+      "createdAt": 1783022803793
+    }
+  ],
+  "sales": [
+    {
+      "id": "1a1bc333-e881-4cda-b308-9df430332c26",
+      "shopId": "f6bc306e-9ba6-43c2-8f1a-88cafa2ae6f0",
+      "branchId": "f3cd5588-34a5-4b00-b311-4bcd57dbd498",
+      "customerId": null,
+      "ts": 1783023796433,
+      "items": [
+        {
+          "productId": "6e513b0c-ea39-4d2b-b110-432184d09cab",
+          "name": "soska",
+          "price": 12000,
+          "cost": 16000,
+          "qty": 100
+        }
+      ],
+      "total": 1200000,
+      "profit": -400000,
+      "pay": "Naqd",
+      "paid": 1200000
+    }
+  ],
+  "customers": [],
+  "returns": [],
+  "expenses": [],
+  "branches": [
+    {
+      "id": "f3cd5588-34a5-4b00-b311-4bcd57dbd498",
+      "shopId": "f6bc306e-9ba6-43c2-8f1a-88cafa2ae6f0",
+      "name": "Asosiy filial",
+      "address": "",
+      "createdAt": 1783022714245
+    }
+  ]
+}
